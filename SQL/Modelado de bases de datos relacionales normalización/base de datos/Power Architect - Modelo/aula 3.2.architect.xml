@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<architect-project version="1.0" appversion="1.0.9">
+ <project-name>aula 3.2</project-name>
+ <print-settings numCopies="1" zoom="1.0" pageNumbersPrinted="true" orientation="1" paperWidth="612.0" paperHeight="792.0" leftBorder="50.0" rightBorder="50.0" topBorder="50.0" bottomBorder="50.0" />
+ <project-data-sources>
+  <data-source id="DS0">
+   <property key="Logical" value="PlayPen Database" />
+  </data-source>
+ </project-data-sources>
+ <source-databases>
+ </source-databases>
+ <target-database id="ppdb" dbcs-ref="DS0">
+  <table id="TAB1" populated="true" UUID="45268d12-4349-4512-a2cd-1dfefbd2dc78" name="VENDEDORES" objectType="TABLE" physicalName="VENDEDORES" >
+   <remarks></remarks>
+   <folder id="FOLTAB11" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL2" populated="true" UUID="de6038d5-4ea2-4216-943f-66a1a62743cc" autoIncrement="false" autoIncrementSequenceName="VENDEDORES_cod_vendedor_seq" defaultValue="" name="cod_vendedor" nullable="0" physicalName="cod_vendedor" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL3" populated="true" UUID="80ccbce4-bec2-4f4b-bae8-d350f5a5ce95" autoIncrement="false" autoIncrementSequenceName="VENDEDORES_vendedor_seq" defaultValue="" name="vendedor" nullable="0" physicalName="vendedor" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB13" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB12" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB14" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX4" populated="true" UUID="f4d13aa4-60ed-4998-a50d-3d632d148636" clustered="false" name="VENDEDORES_pk" physicalName="vendedores_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC5" populated="true" UUID="17fd89c4-fa2b-48d8-9df3-5c72e0608b89" ascendingOrDescending="UNSPECIFIED" column-ref="COL2" name="cod_vendedor" physicalName="cod_vendedor" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB6" populated="true" UUID="6f5a654f-646d-45ff-94b4-789ad33dfde8" name="CLIENTES" objectType="TABLE" physicalName="CLIENTES" >
+   <remarks></remarks>
+   <folder id="FOLTAB61" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL7" populated="true" UUID="42ba4680-0c1c-48cb-9ddc-56c23d2ed32c" autoIncrement="false" autoIncrementSequenceName="CLIENTES_dni_seq" defaultValue="" name="dni" nullable="0" physicalName="dni" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    <column id="COL8" populated="true" UUID="15318e3b-ecb4-49a3-8cfa-cfb07d02a64e" autoIncrement="false" autoIncrementSequenceName="CLIENTES_cliente_seq" defaultValue="" name="cliente" nullable="0" physicalName="cliente" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    <column id="COL9" populated="true" UUID="15d0d84f-e660-4b88-a469-a975d2c365ac" autoIncrement="false" autoIncrementSequenceName="CLIENTES_telefono_seq" defaultValue="" name="telefono" nullable="0" physicalName="telefono" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    <column id="COL10" populated="true" UUID="0a42860b-a1d1-4fea-83a1-ecc1c53b910c" autoIncrement="false" autoIncrementSequenceName="CLIENTES_direccion_seq" defaultValue="" name="direccion" nullable="0" physicalName="direccion" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB63" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB62" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB64" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX11" populated="true" UUID="7cde83da-b2c4-4bf9-93b7-d1a2cbfcee03" clustered="false" name="CLIENTES_pk" physicalName="clientes_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC12" populated="true" UUID="d61dc7aa-f663-4e0b-a695-36e8a3ce105a" ascendingOrDescending="UNSPECIFIED" column-ref="COL7" name="dni" physicalName="dni" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB13" populated="true" UUID="c602551a-dd7c-4cd3-8e80-0fe8f3033dff" name="ITEMS_PEDIDOS" objectType="TABLE" physicalName="ITEMS_PEDIDOS" >
+   <remarks></remarks>
+   <folder id="FOLTAB131" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL14" populated="true" UUID="3891d2e3-d991-489a-bf71-f5999dbe6213" autoIncrement="false" autoIncrementSequenceName="ITEMS_PEDIDOS_cod_producto_seq" defaultValue="" name="cod_producto" nullable="0" physicalName="cod_producto" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL15" populated="true" UUID="20116675-da19-4b31-9194-401e0ce555b5" autoIncrement="false" autoIncrementSequenceName="ITEMS_PEDIDOS_n_factura_seq" defaultValue="" name="n_factura" nullable="0" physicalName="n_factura" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    <column id="COL16" populated="true" UUID="950c940c-319f-4371-b504-1f3287c77fb2" autoIncrement="false" autoIncrementSequenceName="ITEMS_PEDIDOS_ct_vendida_seq" defaultValue="" name="ct_vendida" nullable="0" physicalName="ct_vendida" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB133" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB132" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB134" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX17" populated="true" UUID="de7609fe-e423-42ff-ae08-414b3d65894b" clustered="false" name="ITEMS_PEDIDOS_pk" physicalName="itens pedidos_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC18" populated="true" UUID="dfd96dbf-a463-41d6-90fa-86395a5a759b" ascendingOrDescending="UNSPECIFIED" column-ref="COL14" name="cod_producto" physicalName="cod_producto" />
+     <index-column id="IDC19" populated="true" UUID="bc2aa1c8-db86-4120-80ed-05dc8afb8e11" ascendingOrDescending="UNSPECIFIED" column-ref="COL15" name="n_factura" physicalName="n_factura" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB20" populated="true" UUID="0b2707d9-2a90-43c2-bf10-25d62f60f961" name="PRODUCTOS" objectType="TABLE" physicalName="PRODUCTOS" >
+   <remarks></remarks>
+   <folder id="FOLTAB201" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL21" populated="true" UUID="26f60ece-3f90-442f-841a-0a9c545b1c75" autoIncrement="false" autoIncrementSequenceName="PRODUCTOS_cod_producto_seq" defaultValue="" name="cod_producto" nullable="0" physicalName="cod_producto" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL22" populated="true" UUID="8db1c2ce-bc51-42c6-b754-7e4fb4de1cff" autoIncrement="false" autoIncrementSequenceName="PRODUCTOS_producto_seq" defaultValue="" name="producto" nullable="0" physicalName="producto" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    <column id="COL23" populated="true" UUID="c03630cc-96ed-4522-a2d6-687d3e20a5d7" autoIncrement="false" autoIncrementSequenceName="PRODUCTOS_valor_unitario_seq" defaultValue="" name="valor_unitario" nullable="0" physicalName="valor_unitario" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks></remarks>
+    </column>
+    <column id="COL24" populated="true" UUID="333aa956-38db-4c9f-b9e7-34cbc48063e6" autoIncrement="false" autoIncrementSequenceName="PRODUCTOS_ct_inventario_seq" defaultValue="" name="ct_inventario" nullable="0" physicalName="ct_inventario" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB203" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB202" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB204" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX25" populated="true" UUID="c3c61040-f2a4-48ce-bd39-3e3ef4cb1db9" clustered="false" name="productos_pk" physicalName="produtos_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC26" populated="true" UUID="5e190c30-31d0-45c7-ad5f-b070b5b20296" ascendingOrDescending="UNSPECIFIED" column-ref="COL21" name="cod_producto" physicalName="cod_producto" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB27" populated="true" UUID="ee3612bb-949f-42a7-8db2-09e3159f0a3b" name="PEDIDOS" objectType="TABLE" physicalName="PEDIDOS" >
+   <remarks></remarks>
+   <folder id="FOLTAB271" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL28" populated="true" UUID="6ef6640e-4c47-4ae4-b589-c101c78a99b4" autoIncrement="false" autoIncrementSequenceName="PEDIDOS_n_factura_seq" defaultValue="" name="n_factura" nullable="0" physicalName="n_factura" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    <column id="COL29" populated="true" UUID="992394d5-4c0b-4f43-965e-f1b40f403906" autoIncrement="false" autoIncrementSequenceName="PEDIDOS_cod_vendedor_seq" defaultValue="" name="cod_vendedor" nullable="0" physicalName="cod_vendedor" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL30" populated="true" UUID="0220fec6-3497-4844-97e8-16ff4a61e767" autoIncrement="false" autoIncrementSequenceName="PEDIDOS_dni_seq" defaultValue="" name="dni" nullable="0" physicalName="dni" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-9" userDefinedTypeUUID="087a20b8-b387-474a-b9c8-55eb87aff017" >
+     <remarks></remarks>
+    </column>
+    <column id="COL31" populated="true" UUID="9aa5ee4f-fbfa-4492-b042-a9ed8bca6845" autoIncrement="false" autoIncrementSequenceName="PEDIDOS_valor_venta_seq" defaultValue="" name="valor_venta" nullable="0" physicalName="valor_venta" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks></remarks>
+    </column>
+    <column id="COL32" populated="true" UUID="2d78ea34-08aa-4cef-b644-6f3f25b7fc33" autoIncrement="false" autoIncrementSequenceName="PEDIDOS_fecha_pedido_seq" defaultValue="" name="fecha_pedido" nullable="0" physicalName="fecha_pedido" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL33" populated="true" UUID="798fdfa6-4e1f-4168-9236-aa7a6f0c6392" autoIncrement="false" autoIncrementSequenceName="PEDIDOS_plazo_entrega_seq" defaultValue="" name="plazo_entrega" nullable="0" physicalName="plazo_entrega" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB273" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB272" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB274" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX34" populated="true" UUID="e93b5bec-5a7a-4396-9b38-bdf149126c4c" clustered="false" name="n_factura" physicalName="nota_fiscal" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC35" populated="true" UUID="5f69cd8d-e340-486e-8015-3464792ecef4" ascendingOrDescending="UNSPECIFIED" column-ref="COL28" name="n_factura" physicalName="n_factura" />
+     <index-column id="IDC36" populated="true" UUID="a987b6a0-ea68-4d62-997d-0570884be51f" ascendingOrDescending="UNSPECIFIED" column-ref="COL29" name="cod_vendedor" physicalName="cod_vendedor" />
+     <index-column id="IDC37" populated="true" UUID="9fa0da4b-1968-47e2-9427-75f6422e099c" ascendingOrDescending="UNSPECIFIED" column-ref="COL30" name="dni" physicalName="dni" />
+    </index>
+   </folder>
+  </table>
+  <relationships>
+  </relationships>
+ </target-database>
+ <ddl-generator type="ca.sqlpower.architect.ddl.GenericDDLGenerator" allow-connection="true"> </ddl-generator>
+ <liquibase-settings useSeparateChangeSets="false" generateId="false" idStart="1"/>
+ <create-kettle-job-settings filePath="" jobName="" schemaName="" kettleJoinType="0" savingToFile="true" />
+ <play-pen zoom="1.414213562373095" viewportX="0" viewportY="0" relationship-style="rectilinear" names-displayLogicalNames="true" showPrimaryTag="true" showForeignTag="true" showAlternateTag="true" columnVisibility="ALL" relationshipLabelVisibility="true">
+  <table-pane table-ref="TAB1" x="342" y="82" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB6" x="70" y="72" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB13" x="389" y="333" bgColor="0xf0f0f0" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB20" x="39" y="332" bgColor="0xf0f0f0" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB27" x="363" y="188" bgColor="0xf0f0f0" fgColor="0x000000" rounded="false" dashed="false"/>
+ </play-pen>
+ <critic-manager>
+  <critic-grouping platformType="Generic" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PrimaryKeyCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.RelationshipMappingTypeCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.EmptyRelationshipCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericSequenceNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetDefaultOnColumnWithNoDefaultCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetNullOnNonNullableColumnCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DuplicateNameCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="DB2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DB2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="H2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.H2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="HSQLDB" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.HSQLDBUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="MySQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLCommentCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="Oracle" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OraclePhysicalNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="PostgreSQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PostgreSQLReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerUnsupportedFeaturesCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2000" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2000UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2005" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2005UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+ </critic-manager>
+ <profiles topNCount="10">
+  </profiles>
+  <olap>
+  </olap>
+  <olap-gui>
+  </olap-gui>
+</architect-project>

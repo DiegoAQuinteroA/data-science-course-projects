@@ -1,0 +1,11 @@
+id_libro,nombre_libro,autor,precio,ct_inventario
+11,Un cuento de dos ciudades,Charles Dickens,10.90,5
+12,El Pequeno Principe,Antoine De Saint Exuperi,16.04,2
+13,El caso de los diez Negritos,Aghata Cristie,39.00,3
+14,Viaje a China,Carlos Drummond,40.00,10
+15,"Ella, la Hechicera",Rider Haggard,35.60,1
+16,"El Leon, la Hechicera, y el Armario",C.S. Lewis,30.00,6
+17,El Codigo da Vinci,Dan Brown,53.99,2
+18,El Senor de los anillos A sociedad del Anillo,J.R.R Tolkien,45.82,8
+19,El Senor de los anillos Las dos Torres,J.R.R Tolkien,45.82,3
+20,El Senor de los anillos El Regreso del Rey,J.R.R Tolkien,45.82,1

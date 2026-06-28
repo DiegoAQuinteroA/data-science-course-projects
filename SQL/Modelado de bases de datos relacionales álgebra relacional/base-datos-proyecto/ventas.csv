@@ -1,0 +1,21 @@
+id_pedido,id_vendedor_ventas,id_libro,nombre_libro,ct_vendida
+1,4,5,Sombras y Huesos,2
+2,2,9,La Llama de Ember,8
+3,1,6,Pegaso y el Fuego del Olimpo,3
+4,3,3,Resident Evil Caliban Cove,3
+5,2,5,Sombras y Huesos,8
+6,4,3,Resident Evil Caliban Cove,9
+7,1,8,Ciudad de las Almas Perdidas,7
+8,1,9,La Llama de Ember,7
+9,3,3,Resident Evil Caliban Cove,9
+10,1,8,Ciudad de las Almas Perdidas,7
+11,2,3,Resident Evil Caliban Cove,9
+12,2,4,El Simbolo Perdido,6
+13,3,4,El Simbolo Perdido,3
+14,1,1,Percy Jackson y el Ladron de Rayos,4
+15,1,6,Pegaso y el Fuego del Olimpo,6
+16,1,1,Percy Jackson y el Ladron de Rayos,5
+17,2,6,Pegaso y el Fuego del Olimpo,8
+18,1,9,La Llama de Ember,10
+19,4,4,El Simbolo Perdido,4
+20,2,1,Percy Jackson y el Ladron de Rayos,10
